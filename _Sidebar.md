@@ -1,2 +1,3 @@
 - [Installation](https://github.com/JuanWick/IOT_CarPark_Arduino/wiki/Installation)
 - [Resources](https://github.com/JuanWick/IOT_CarPark_Arduino/wiki/Resources)
+- [Contributing](https://github.com/JuanWick/IOT_CarPark_Arduino/wiki/Contributing)
