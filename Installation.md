@@ -1,5 +1,5 @@
 # ARDUINO 
-If you don't have Arduino, download it: arduino.cc/en/main/software
+If you don't have Arduino, download it: [arduino.cc/en/main/software](https://www.arduino.cc/en/Main/Software)
 
 If you don't use Linux, you need drivers: wiki.wemos.cc/downloads
 
