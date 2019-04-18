@@ -1,6 +1,6 @@
-# ARDUINO 
+# INSTALLATION
 
-### INSTALLATION
+### ARDUINO
 
 If you don't have Arduino, download it: [arduino.cc/en/main/software](https://www.arduino.cc/en/Main/Software)
 
