@@ -1,6 +1,4 @@
-Welcome to the IOT_CarPark_Arduino wiki!
-
-ARDUINO 
+# ARDUINO 
 If you don't have Arduino, download it: arduino.cc/en/main/software
 
 If you don't use Linux, you need drivers: wiki.wemos.cc/downloads
