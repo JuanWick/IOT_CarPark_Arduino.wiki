@@ -20,3 +20,7 @@ It will allow you to install these libraries, here is the procedure:
 [arduino.cc/en/Guide/Libraries#toc3](https://www.arduino.cc/en/Guide/Libraries#toc3)
 
 ### EXTERNAL LIBRARIES
+
+You need to install many external libraries to use devices : 
+
+[New Ping ](https://github.com/jshaw/NewPingESP8266?fbclid=IwAR2mt-W76gyxQAFWk5WAwJruevbQXnMovpVeLxJMi1ZO6GkkS41ZS30dnso)
