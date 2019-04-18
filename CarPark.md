@@ -24,3 +24,5 @@ It will allow you to install these libraries, here is the procedure:
 You need to install many external libraries to use devices : 
 
 [New Ping ](https://github.com/jshaw/NewPingESP8266?fbclid=IwAR2mt-W76gyxQAFWk5WAwJruevbQXnMovpVeLxJMi1ZO6GkkS41ZS30dnso)
+
+[Grove-LCD-RGB](https://github.com/Seeed-Studio/Grove_LCD_RGB_Backlight?fbclid=IwAR0jtV_M3EbhTXvcVwaKKRSxzrNCILvNbBL4eCljMWSi2zT2LRb0M5lNnZE)
