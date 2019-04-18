@@ -8,12 +8,12 @@
 # Tasks
 
 Juan-Manuel Anghileri
-- Wifi connection : Scan local open networks, ping on address, custom payloads on pings
+- Wifi connection : Scan local open networks, ping on address, custom payloads on pings, automatic reconnection
 - Cloud : Which one and how to receive the data
 - Switch from Arduino to ESP8266 (assembly and code)
 
 Antoine Porquet
-- Wifi connection : Scan local open networks, ping on address, custom payloads on pings
+- Wifi connection : Scan local open networks, ping on address, custom payloads on pings, automatic reconnection
 - Cloud : Which one and how to receive the data
 - Documentation
 - Module assembly
