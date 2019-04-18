@@ -1,6 +1,6 @@
 # Arduino
 
-Download **Arduino** : [arduino.cc/en/main/software](https://www.arduino.cc/en/Main/Software)
+[**Download link**](https://www.arduino.cc/en/Main/Software)
 
 **Windows** & **MacOS** :
 - You need drivers: [wiki.wemos.cc/downloads](https://wiki.wemos.cc/downloads)
