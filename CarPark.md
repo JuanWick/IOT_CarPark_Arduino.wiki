@@ -18,3 +18,5 @@ Open Sound Control (osc) by Adrian Freed and Yotam Mann
 It will allow you to install these libraries, here is the procedure:
 
 [arduino.cc/en/Guide/Libraries#toc3](https://www.arduino.cc/en/Guide/Libraries#toc3)
+
+### EXTERNAL LIBRARIES
