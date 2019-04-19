@@ -10,8 +10,6 @@ If you never used **ESP8266** with your Arduino IDE you need to follow this proc
 
 This [procedure](https://www.arduino.cc/en/Guide/Libraries#toc3) guides you to install libraries.
 
-Install **MPU-6050** and **OSC** (Open Sound Control by Adrian Freed and Yotam Mann) if it's not done yet.
-
 # External libraries
 
 You need to install many external libraries to use devices : 
